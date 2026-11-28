@@ -575,6 +575,14 @@ make coverage-report
 
 Run `make fmt && make check` as the pre-commit gate — format first, then lint + tests.
 
+## Sponsors
+
+gw is developed and maintained independently. If it helps you, please
+consider supporting its development via
+[GitHub Sponsors](https://github.com/sponsors/sotarok).
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-gw-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/sotarok)
+
 ## License
 
 MIT
